@@ -1,0 +1,16 @@
+{
+  "name": "ggombee-marketplace",
+  "description": "ggombee의 Claude Code 플러그인 마켓플레이스",
+  "plugins": [
+    {
+      "name": "ggombee-agents",
+      "description": "범용 멀티 에이전트 Claude Code 플러그인. 프로젝트 스택에 맞는 에이전트/스킬/모듈 자동 제공",
+      "version": "1.0.0",
+      "source": {
+        "type": "github",
+        "repo": "ggombee/ggombee-agents"
+      },
+      "keywords": ["agents", "multi-agent", "react", "nextjs", "frontend"]
+    }
+  ]
+}
