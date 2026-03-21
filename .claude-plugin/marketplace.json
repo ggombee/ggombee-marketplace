@@ -1,21 +1,19 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "ggombee-marketplace",
-  "description": "ggombee의 Claude Code 플러그인 마켓플레이스",
+  "name": "forge-market",
   "owner": {
     "name": "ggombee",
     "email": "ggombee@users.noreply.github.com"
   },
   "plugins": [
     {
-      "name": "ggombee-agents",
-      "description": "범용 멀티 에이전트 Claude Code 플러그인. 프로젝트 스택에 맞는 에이전트/스킬/모듈 자동 제공",
+      "name": "code-forge",
+      "description": "프로젝트 스택에 맞는 에이전트, 스킬, 컨벤션을 조합하는 Claude Code 플러그인. Smith 에이전트 빌드 시스템 지원.",
       "category": "development",
       "source": {
         "source": "url",
-        "url": "https://github.com/ggombee/ggombee-agents.git"
+        "url": "https://github.com/ggombee/code-forge.git"
       },
-      "homepage": "https://github.com/ggombee/ggombee-agents"
+      "homepage": "https://github.com/ggombee/code-forge"
     }
   ]
 }
